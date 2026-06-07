@@ -191,16 +191,14 @@ into the URL field and click **Load from URL**. `kagglehub` handles authenticati
 
 ## 📸 Screenshots
 
-> *(Add screenshots here)*
-
 | Page | Preview |
 |------|---------|
-| Load & Health | `screenshots/01_load_health.png` |
-| EDA | `screenshots/02_eda.png` |
-| Preprocess | `screenshots/03_preprocess.png` |
-| Train Models | `screenshots/04_benchmark.png` |
-| Predict | `screenshots/05_predict.png` |
-| Insights | `screenshots/06_insights.png` |
+| Load & Health | ![Load & Health](screenshots/01_load_health.png) |
+| EDA | ![EDA](screenshots/02_eda.png) |
+| Preprocess | ![Preprocess](screenshots/03_preprocess.png) |
+| Train Models | ![Train Models](screenshots/04_benchmark.png) |
+| Predict | ![Predict](screenshots/05_predict.png) |
+| Insights | ![Insights](screenshots/06_insights.png) |
 
 ---
 
