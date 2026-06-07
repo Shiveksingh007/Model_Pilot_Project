@@ -119,7 +119,7 @@ modelpilot/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/[YOUR_USERNAME]/ModelPilot.git
+git clone https://github.com/Shiveksingh007/ModelPilot.git
 cd ModelPilot
 
 # 2. (Optional but recommended) Create a virtual environment
@@ -242,10 +242,10 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 👨‍💻 Author
 
-**Shiv**
+**Shivek Singh**
 
-[![GitHub](https://img.shields.io/badge/GitHub-@[YOUR_USERNAME]-181717?style=flat-square&logo=github)](https://github.com/[YOUR_USERNAME])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/[YOUR_LINKEDIN])
+[![GitHub](https://img.shields.io/badge/GitHub-@[YOUR_USERNAME]-181717?style=flat-square&logo=github)](https://github.com/Shiveksingh007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/shivek-singh-805454330)
 
 ---
 
